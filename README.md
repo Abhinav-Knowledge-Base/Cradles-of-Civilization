@@ -1,5 +1,10 @@
 # Cradles of Civilization
 
+**Live Website:** [https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/](https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/)  
+**Featured Episode (Season 2, Ep. 12 — The Tablet):** [https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/episodes/2/12-the-tablet/](https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/episodes/2/12-the-tablet/)  
+**Curated Viewing Paths:** [https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/paths/](https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/paths/)  
+**Comparative Matrix:** [https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/matrix/](https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/matrix/)
+
 Complete series documentation. One file per episode. Seventy-two episodes.
 
 This folder is only this series. *The Last Five Hundred Years* and *Discovery of India* are separate projects, with their own episode counts, honesty rules, and archives. They are not seasons of *Cradles*, and *Cradles* is not a preface glued onto either of them. Where a subject touches the historical subcontinent, this series stops at the urban experiment in the Indus basin. It does not continue into later South Asian history.
