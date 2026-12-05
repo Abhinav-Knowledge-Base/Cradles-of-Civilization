@@ -105,7 +105,7 @@ const samplerEpisodes = samplerEpNums
       <a href={withBase('/paths')} style="font-size: 0.88rem; font-weight: 600;">View All Paths &rarr;</a>
     </div>
 
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+    <div class="responsive-grid" style="gap: 18px;">
       {samplerEpisodes.map((ep) => ep && (
         <a
           href={withBase(`/episodes/${ep.seasonSlug}/${ep.slug}`)}
@@ -140,7 +140,7 @@ const samplerEpisodes = samplerEpNums
       </p>
     </div>
 
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px;">
+    <div class="responsive-grid-lg">
       {seasons.map((s) => (
         <div
           style={`background: var(--bg-card); border: 1px solid var(--border-subtle); border-left: 4px solid ${s.color}; border-radius: 12px; padding: 28px; display: flex; flex-direction: column;`}

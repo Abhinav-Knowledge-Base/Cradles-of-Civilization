@@ -5,7 +5,7 @@
 **Curated Viewing Paths:** [https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/paths/](https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/paths/)  
 **Comparative Matrix:** [https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/matrix/](https://abhinav-knowledge-base.github.io/Cradles-of-Civilization/matrix/)
 
-Complete series documentation. One file per episode. Seventy-two episodes.
+Complete series documentation. Seventy-two episodes in **season folders**: [`seasons/`](seasons/README.md) → `season-01` … `season-09` → `episodes/`.
 
 This folder is only this series. *The Last Five Hundred Years* and *Discovery of India* are separate projects, with their own episode counts, honesty rules, and archives. They are not seasons of *Cradles*, and *Cradles* is not a preface glued onto either of them. Where a subject touches the historical subcontinent, this series stops at the urban experiment in the Indus basin. It does not continue into later South Asian history.
 
@@ -112,102 +112,102 @@ Episodes 65–72 place secondary and easily mislabeled centers — Elam and the 
 
 ### Season 1 — The Word and the Ground
 
-1. [What the Word Did](01%20What%20the%20Word%20Did.md)
-2. [Before the Surplus](02%20Before%20the%20Surplus.md)
-3. [Farming Is Not a City](03%20Farming%20Is%20Not%20a%20City.md)
-4. [The Childe List](04%20The%20Childe%20List.md)
-5. [How a Date Is Made](05%20How%20a%20Date%20Is%20Made.md)
-6. [Three Achievements, Not One](06%20Three%20Achievements%2C%20Not%20One.md)
-7. [Primary and Secondary](07%20Primary%20and%20Secondary.md)
-8. [How Many Lamps](08%20How%20Many%20Lamps.md)
+1. [What the Word Did](seasons/season-01/episodes/01%20What%20the%20Word%20Did.md)
+2. [Before the Surplus](seasons/season-01/episodes/02%20Before%20the%20Surplus.md)
+3. [Farming Is Not a City](seasons/season-01/episodes/03%20Farming%20Is%20Not%20a%20City.md)
+4. [The Childe List](seasons/season-01/episodes/04%20The%20Childe%20List.md)
+5. [How a Date Is Made](seasons/season-01/episodes/05%20How%20a%20Date%20Is%20Made.md)
+6. [Three Achievements, Not One](seasons/season-01/episodes/06%20Three%20Achievements,%20Not%20One.md)
+7. [Primary and Secondary](seasons/season-01/episodes/07%20Primary%20and%20Secondary.md)
+8. [How Many Lamps](seasons/season-01/episodes/08%20How%20Many%20Lamps.md)
 
 ### Season 2 — Mesopotamia
 
-9. [Rivers That Moved](09%20Rivers%20That%20Moved.md)
-10. [The Ubaid Villages](10%20The%20Ubaid%20Villages.md)
-11. [Uruk](11%20Uruk.md)
-12. [The Tablet](12%20The%20Tablet.md)
-13. [Rations and the Temple](13%20Rations%20and%20the%20Temple.md)
-14. [City-States](14%20City-States.md)
-15. [Akkad and Ur](15%20Akkad%20and%20Ur.md)
-16. [The Stele at Susa](16%20The%20Stele%20at%20Susa.md)
+9. [Rivers That Moved](seasons/season-02/episodes/09%20Rivers%20That%20Moved.md)
+10. [The Ubaid Villages](seasons/season-02/episodes/10%20The%20Ubaid%20Villages.md)
+11. [Uruk](seasons/season-02/episodes/11%20Uruk.md)
+12. [The Tablet](seasons/season-02/episodes/12%20The%20Tablet.md)
+13. [Rations and the Temple](seasons/season-02/episodes/13%20Rations%20and%20the%20Temple.md)
+14. [City-States](seasons/season-02/episodes/14%20City-States.md)
+15. [Akkad and Ur](seasons/season-02/episodes/15%20Akkad%20and%20Ur.md)
+16. [The Stele at Susa](seasons/season-02/episodes/16%20The%20Stele%20at%20Susa.md)
 
 ### Season 3 — The Nile
 
-17. [The Counted Flood](17%20The%20Counted%20Flood.md)
-18. [Before the Crowns](18%20Before%20the%20Crowns.md)
-19. [Unification on a Palette](19%20Unification%20on%20a%20Palette.md)
-20. [The Early State](20%20The%20Early%20State.md)
-21. [Pyramids as Payroll](21%20Pyramids%20as%20Payroll.md)
-22. [Signs for the Dead and the Living](22%20Signs%20for%20the%20Dead%20and%20the%20Living.md)
-23. [Maat and the Village](23%20Maat%20and%20the%20Village.md)
-24. [South of the Cataract](24%20South%20of%20the%20Cataract.md)
+17. [The Counted Flood](seasons/season-03/episodes/17%20The%20Counted%20Flood.md)
+18. [Before the Crowns](seasons/season-03/episodes/18%20Before%20the%20Crowns.md)
+19. [Unification on a Palette](seasons/season-03/episodes/19%20Unification%20on%20a%20Palette.md)
+20. [The Early State](seasons/season-03/episodes/20%20The%20Early%20State.md)
+21. [Pyramids as Payroll](seasons/season-03/episodes/21%20Pyramids%20as%20Payroll.md)
+22. [Signs for the Dead and the Living](seasons/season-03/episodes/22%20Signs%20for%20the%20Dead%20and%20the%20Living.md)
+23. [Maat and the Village](seasons/season-03/episodes/23%20Maat%20and%20the%20Village.md)
+24. [South of the Cataract](seasons/season-03/episodes/24%20South%20of%20the%20Cataract.md)
 
 ### Season 4 — The Indus Basin
 
-25. [A Basin, Not a Nation](25%20A%20Basin%2C%20Not%20a%20Nation.md)
-26. [Before the Grid](26%20Before%20the%20Grid.md)
-27. [Harappa](27%20Harappa.md)
-28. [Mohenjo-daro](28%20Mohenjo-daro.md)
-29. [Brick, Water, and Weight](29%20Brick%2C%20Water%2C%20and%20Weight.md)
-30. [Seals and Unread Signs](30%20Seals%20and%20Unread%20Signs.md)
-31. [Meluhha](31%20Meluhha.md)
-32. [After the Grids](32%20After%20the%20Grids.md)
+25. [A Basin, Not a Nation](seasons/season-04/episodes/25%20A%20Basin,%20Not%20a%20Nation.md)
+26. [Before the Grid](seasons/season-04/episodes/26%20Before%20the%20Grid.md)
+27. [Harappa](seasons/season-04/episodes/27%20Harappa.md)
+28. [Mohenjo-daro](seasons/season-04/episodes/28%20Mohenjo-daro.md)
+29. [Brick, Water, and Weight](seasons/season-04/episodes/29%20Brick,%20Water,%20and%20Weight.md)
+30. [Seals and Unread Signs](seasons/season-04/episodes/30%20Seals%20and%20Unread%20Signs.md)
+31. [Meluhha](seasons/season-04/episodes/31%20Meluhha.md)
+32. [After the Grids](seasons/season-04/episodes/32%20After%20the%20Grids.md)
 
 ### Season 5 — East Asia
 
-33. [Many Landscapes](33%20Many%20Landscapes.md)
-34. [Millet and Rice](34%20Millet%20and%20Rice.md)
-35. [Liangzhu](35%20Liangzhu.md)
-36. [Erlitou](36%20Erlitou.md)
-37. [Oracle Bones](37%20Oracle%20Bones.md)
-38. [Bronze as Ritual](38%20Bronze%20as%20Ritual.md)
-39. [Anyang](39%20Anyang.md)
-40. [What Zhou Kept](40%20What%20Zhou%20Kept.md)
+33. [Many Landscapes](seasons/season-05/episodes/33%20Many%20Landscapes.md)
+34. [Millet and Rice](seasons/season-05/episodes/34%20Millet%20and%20Rice.md)
+35. [Liangzhu](seasons/season-05/episodes/35%20Liangzhu.md)
+36. [Erlitou](seasons/season-05/episodes/36%20Erlitou.md)
+37. [Oracle Bones](seasons/season-05/episodes/37%20Oracle%20Bones.md)
+38. [Bronze as Ritual](seasons/season-05/episodes/38%20Bronze%20as%20Ritual.md)
+39. [Anyang](seasons/season-05/episodes/39%20Anyang.md)
+40. [What Zhou Kept](seasons/season-05/episodes/40%20What%20Zhou%20Kept.md)
 
 ### Season 6 — Mesoamerica
 
-41. [Maize Takes Time](41%20Maize%20Takes%20Time.md)
-42. [Before a Mother Culture](42%20Before%20a%20Mother%20Culture.md)
-43. [San Lorenzo and La Venta](43%20San%20Lorenzo%20and%20La%20Venta.md)
-44. [Counting in Stone and Bark](44%20Counting%20in%20Stone%20and%20Bark.md)
-45. [Monte Alban](45%20Monte%20Alban.md)
-46. [Teotihuacan](46%20Teotihuacan.md)
-47. [Maya Cities](47%20Maya%20Cities.md)
-48. [More Than One Ending](48%20More%20Than%20One%20Ending.md)
+41. [Maize Takes Time](seasons/season-06/episodes/41%20Maize%20Takes%20Time.md)
+42. [Before a Mother Culture](seasons/season-06/episodes/42%20Before%20a%20Mother%20Culture.md)
+43. [San Lorenzo and La Venta](seasons/season-06/episodes/43%20San%20Lorenzo%20and%20La%20Venta.md)
+44. [Counting in Stone and Bark](seasons/season-06/episodes/44%20Counting%20in%20Stone%20and%20Bark.md)
+45. [Monte Alban](seasons/season-06/episodes/45%20Monte%20Alban.md)
+46. [Teotihuacan](seasons/season-06/episodes/46%20Teotihuacan.md)
+47. [Maya Cities](seasons/season-06/episodes/47%20Maya%20Cities.md)
+48. [More Than One Ending](seasons/season-06/episodes/48%20More%20Than%20One%20Ending.md)
 
 ### Season 7 — The Andes
 
-49. [Coast and Mountain](49%20Coast%20and%20Mountain.md)
-50. [Caral](50%20Caral.md)
-51. [Monument Without Script](51%20Monument%20Without%20Script.md)
-52. [Chavin](52%20Chavin.md)
-53. [The Moche Polities](53%20The%20Moche%20Polities.md)
-54. [Tiwanaku and Wari](54%20Tiwanaku%20and%20Wari.md)
-55. [The Knotted Record](55%20The%20Knotted%20Record.md)
-56. [The Inca Come Late](56%20The%20Inca%20Come%20Late.md)
+49. [Coast and Mountain](seasons/season-07/episodes/49%20Coast%20and%20Mountain.md)
+50. [Caral](seasons/season-07/episodes/50%20Caral.md)
+51. [Monument Without Script](seasons/season-07/episodes/51%20Monument%20Without%20Script.md)
+52. [Chavin](seasons/season-07/episodes/52%20Chavin.md)
+53. [The Moche Polities](seasons/season-07/episodes/53%20The%20Moche%20Polities.md)
+54. [Tiwanaku and Wari](seasons/season-07/episodes/54%20Tiwanaku%20and%20Wari.md)
+55. [The Knotted Record](seasons/season-07/episodes/55%20The%20Knotted%20Record.md)
+56. [The Inca Come Late](seasons/season-07/episodes/56%20The%20Inca%20Come%20Late.md)
 
 ### Season 8 — Africa Beyond the Short List
 
-57. [Why the Lists Were Short](57%20Why%20the%20Lists%20Were%20Short.md)
-58. [Kerma](58%20Kerma.md)
-59. [Napata and Meroe](59%20Napata%20and%20Meroe.md)
-60. [Aksum](60%20Aksum.md)
-61. [Jenne-Jeno](61%20Jenne-Jeno.md)
-62. [Later Cities Are Still Cities](62%20Later%20Cities%20Are%20Still%20Cities.md)
-63. [Contact Is Not Copying](63%20Contact%20Is%20Not%20Copying.md)
-64. [Africa in the Matrix](64%20Africa%20in%20the%20Matrix.md)
+57. [Why the Lists Were Short](seasons/season-08/episodes/57%20Why%20the%20Lists%20Were%20Short.md)
+58. [Kerma](seasons/season-08/episodes/58%20Kerma.md)
+59. [Napata and Meroe](seasons/season-08/episodes/59%20Napata%20and%20Meroe.md)
+60. [Aksum](seasons/season-08/episodes/60%20Aksum.md)
+61. [Jenne-Jeno](seasons/season-08/episodes/61%20Jenne-Jeno.md)
+62. [Later Cities Are Still Cities](seasons/season-08/episodes/62%20Later%20Cities%20Are%20Still%20Cities.md)
+63. [Contact Is Not Copying](seasons/season-08/episodes/63%20Contact%20Is%20Not%20Copying.md)
+64. [Africa in the Matrix](seasons/season-08/episodes/64%20Africa%20in%20the%20Matrix.md)
 
 ### Season 9 — Other Centers and the Comparison
 
-65. [States That Formed in Traffic](65%20States%20That%20Formed%20in%20Traffic.md)
-66. [The Aegean Palaces](66%20The%20Aegean%20Palaces.md)
-67. [Cahokia](67%20Cahokia.md)
-68. [Highlands, Islands, and Dark Earth](68%20Highlands%2C%20Islands%2C%20and%20Dark%20Earth.md)
-69. [Water Is Not a Government](69%20Water%20Is%20Not%20a%20Government.md)
-70. [Palace, Council, and Silence](70%20Palace%2C%20Council%2C%20and%20Silence.md)
-71. [Collapse Is a Regional Word](71%20Collapse%20Is%20a%20Regional%20Word.md)
-72. [The Count Stays Open](72%20The%20Count%20Stays%20Open.md)
+65. [States That Formed in Traffic](seasons/season-09/episodes/65%20States%20That%20Formed%20in%20Traffic.md)
+66. [The Aegean Palaces](seasons/season-09/episodes/66%20The%20Aegean%20Palaces.md)
+67. [Cahokia](seasons/season-09/episodes/67%20Cahokia.md)
+68. [Highlands, Islands, and Dark Earth](seasons/season-09/episodes/68%20Highlands,%20Islands,%20and%20Dark%20Earth.md)
+69. [Water Is Not a Government](seasons/season-09/episodes/69%20Water%20Is%20Not%20a%20Government.md)
+70. [Palace, Council, and Silence](seasons/season-09/episodes/70%20Palace,%20Council,%20and%20Silence.md)
+71. [Collapse Is a Regional Word](seasons/season-09/episodes/71%20Collapse%20Is%20a%20Regional%20Word.md)
+72. [The Count Stays Open](seasons/season-09/episodes/72%20The%20Count%20Stays%20Open.md)
 
 ## What the last episode still owes
 

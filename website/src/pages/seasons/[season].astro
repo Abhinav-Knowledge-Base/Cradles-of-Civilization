@@ -23,9 +23,9 @@ if (!seasonData) {
   description={seasonData.description}
   activeNav={seasonData.slug}
 >
-  <div class="container" style="padding-top: 40px; padding-bottom: 80px;">
+  <div class="container page-section">
     <!-- Breadcrumb -->
-    <nav style="display: flex; gap: 8px; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 24px;">
+    <nav class="breadcrumb-nav">
       <a href={withBase('/')} style="color: var(--text-muted);">Home</a>
       <span>/</span>
       <span>Seasons</span>
@@ -35,9 +35,9 @@ if (!seasonData) {
 
     <!-- Season Hero Banner -->
     <div
-      style={`background: linear-gradient(135deg, rgba(23, 19, 15, 0.9) 0%, rgba(10, 9, 8, 0.95) 100%); border: 1px solid var(--border-subtle); border-left: 4px solid ${seasonData.color}; border-radius: 16px; padding: 40px; margin-bottom: 50px;`}
+      style={`background: linear-gradient(135deg, rgba(23, 19, 15, 0.9) 0%, rgba(10, 9, 8, 0.95) 100%); border: 1px solid var(--border-subtle); border-left: 4px solid ${seasonData.color}; border-radius: 16px; padding: clamp(20px, 4vw, 40px); margin-bottom: clamp(28px, 5vw, 50px);`}
     >
-      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap;">
         <span class="meta-pill season" style={`color: ${seasonData.accent}`}>Season {seasonData.number}</span>
         <span style="font-size: 1.4rem;">{seasonData.icon}</span>
         <span style="font-size: 0.85rem; color: var(--text-muted);">&middot; {seasonData.episodeCount} Episodes</span>
@@ -58,7 +58,7 @@ if (!seasonData) {
 
     <!-- Episodes Grid -->
     <div>
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+      <div class="section-header-row">
         <h2 style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: #fff;">
           All Episodes in Season {seasonData.number}
         </h2>
@@ -67,7 +67,7 @@ if (!seasonData) {
         </span>
       </div>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;">
+      <div class="responsive-grid">
         {seasonData.episodes.map((ep) => (
           <a
             href={withBase(`/episodes/${ep.seasonSlug}/${ep.slug}`)}

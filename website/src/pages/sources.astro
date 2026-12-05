@@ -13,16 +13,16 @@ const { html, toc } = parseMarkdown(raw);
   description="Master catalog of archaeological reports, site registers, radiocarbon sequences, and translations for Cradles of Civilization."
   activeNav="sources"
 >
-  <div class="container" style="padding-top: 40px; padding-bottom: 80px;">
+  <div class="container page-section">
     <!-- Breadcrumb -->
-    <nav style="display: flex; gap: 8px; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 24px;">
+    <nav class="breadcrumb-nav">
       <a href={withBase('/')} style="color: var(--text-muted);">Home</a>
       <span>/</span>
       <span style="color: var(--text-primary);">Source Catalog</span>
     </nav>
 
     <!-- Header Banner -->
-    <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-left: 4px solid var(--gold-primary); border-radius: 16px; padding: 40px; margin-bottom: 40px;">
+    <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-left: 4px solid var(--gold-primary); border-radius: 16px; padding: clamp(20px, 4vw, 40px); margin-bottom: clamp(24px, 4vw, 40px);">
       <div class="hero-badge" style="margin-bottom: 16px;">
         <span>Site Registers &amp; Bibliography</span>
       </div>
