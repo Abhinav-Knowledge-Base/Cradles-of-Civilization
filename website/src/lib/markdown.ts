@@ -103,7 +103,17 @@ export function parseMarkdown(rawContent: string): ParsedMarkdown {
       },
 
       table({ header, rows }) {
-        return `<div class="table-container"><table><thead>${header}</thead><tbody>${rows}</tbody></table></div>`;
+        const parseInline = (tokens: unknown[]) =>
+          (this as { parser: { parseInline: (tokens: unknown[]) => string } }).parser.parseInline(tokens);
+        const cellHtml = (cell: { align?: string | null; tokens: unknown[] }, tag: string) => {
+          const align = cell.align ? ` style="text-align:${cell.align}"` : '';
+          return `<${tag}${align}>${parseInline(cell.tokens)}</${tag}>`;
+        };
+        const head = `<tr>${header.map((cell) => cellHtml(cell, 'th')).join('')}</tr>`;
+        const body = rows
+          .map((row) => `<tr>${row.map((cell) => cellHtml(cell, 'td')).join('')}</tr>`)
+          .join('');
+        return `<div class="table-container"><table><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
       },
 
       code({ text, lang }) {
