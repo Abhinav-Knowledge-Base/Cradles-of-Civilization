@@ -1,0 +1,251 @@
+---
+import { getAllSeasons } from '../lib/episodes';
+import { withBase } from '../lib/base';
+
+const seasons = getAllSeasons();
+const pathname = Astro.url.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '') || '/';
+const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+const isHome = pathname === base || pathname === '/' || pathname === '';
+
+const tab = pathname.includes('/paths')
+  ? 'paths'
+  : pathname.includes('/matrix')
+    ? 'matrix'
+    : pathname.includes('/seasons') || pathname.includes('/episodes')
+      ? 'seasons'
+      : pathname.includes('/guide') || pathname.includes('/sources') || pathname.includes('/factcheck')
+        ? 'index'
+        : isHome
+          ? 'home'
+          : 'home';
+
+const guides = [
+  { href: '/paths', label: 'Viewing paths', note: 'Curated route' },
+  { href: '/matrix', label: 'Comparative matrix', note: 'Side-by-side index' },
+  { href: '/guide', label: 'Handbook', note: 'How to read the series' },
+  { href: '/sources', label: 'Source catalog', note: 'Bibliography' },
+  { href: '/factcheck', label: 'Factcheck', note: 'Evidence rules' },
+];
+---
+
+<div id="site-index-backdrop" class="site-index-backdrop" hidden></div>
+
+<div
+  id="site-index-sheet"
+  class="site-index-sheet"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="site-index-title"
+  hidden
+>
+  <div class="site-index-grabber" aria-hidden="true"></div>
+  <div class="site-index-head">
+    <div>
+      <p class="site-index-kicker">Cradles of Civilization</p>
+      <h2 id="site-index-title">Site index</h2>
+    </div>
+    <button id="site-index-close" class="site-index-close" type="button" aria-label="Close index">
+      Close
+    </button>
+  </div>
+
+  <button type="button" class="site-index-search" data-open-search>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+    Search all 72 episodes
+  </button>
+
+  <div id="page-index-block" class="site-index-block" hidden>
+    <p class="site-index-label">On this page</p>
+    <ul id="page-index-list" class="page-index-list"></ul>
+  </div>
+
+  <div class="site-index-block">
+    <p class="site-index-label">Guides and indexes</p>
+    <ul class="guide-index-list">
+      {guides.map((item) => (
+        <li>
+          <a href={withBase(item.href)}>
+            <span>{item.label}</span>
+            <small>{item.note}</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <div class="site-index-block">
+    <p class="site-index-label">Nine seasons</p>
+    <ul class="season-index-list">
+      {seasons.map((season) => (
+        <li>
+          <a href={withBase(`/seasons/${season.slug}`)}>
+            <span class="season-index-icon" aria-hidden="true">{season.icon}</span>
+            <span class="season-index-copy">
+              <strong>Season {season.number} · {season.title}</strong>
+              <small>{season.episodeCount} episodes</small>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>
+
+<nav class="site-tabs" aria-label="Primary">
+  <a href={withBase('/')} class:list={['site-tab', { 'is-active': tab === 'home' }]} aria-current={tab === 'home' ? 'page' : undefined}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z" /></svg>
+    <span>Home</span>
+  </a>
+  <a href={withBase('/#seasons')} class:list={['site-tab', { 'is-active': tab === 'seasons' }]} aria-current={tab === 'seasons' ? 'page' : undefined}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v6H4zm9 0h7v6h-7zM4 13h7v6H4zm9 0h7v6h-7z" /></svg>
+    <span>Seasons</span>
+  </a>
+  <a href={withBase('/paths')} class:list={['site-tab', { 'is-active': tab === 'paths' }]} aria-current={tab === 'paths' ? 'page' : undefined}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2H7zm0 16h10v2H7zM5 7h14v2H5zm2 4h10v2H7z" /></svg>
+    <span>Paths</span>
+  </a>
+  <a href={withBase('/matrix')} class:list={['site-tab', { 'is-active': tab === 'matrix' }]} aria-current={tab === 'matrix' ? 'page' : undefined}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z" /></svg>
+    <span>Matrix</span>
+  </a>
+  <button
+    id="site-index-open"
+    class:list={['site-tab', { 'is-active': tab === 'index' }]}
+    type="button"
+    aria-expanded="false"
+    aria-controls="site-index-sheet"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h10v2H4z" /></svg>
+    <span>Index</span>
+  </button>
+</nav>
+
+<script>
+  function initSiteIndex() {
+    const openBtn = document.getElementById('site-index-open');
+    const closeBtn = document.getElementById('site-index-close');
+    const sheet = document.getElementById('site-index-sheet');
+    const backdrop = document.getElementById('site-index-backdrop');
+    const pageBlock = document.getElementById('page-index-block');
+    const pageList = document.getElementById('page-index-list');
+
+    if (!openBtn || !sheet || !backdrop || openBtn.dataset.bound === 'true') return;
+    openBtn.dataset.bound = 'true';
+
+    function fillPageIndex() {
+      if (!pageBlock || !pageList) return;
+      const links = document.querySelectorAll('.reader-layout .toc-list a');
+      pageList.innerHTML = '';
+      if (!links.length) {
+        pageBlock.hidden = true;
+        return;
+      }
+      links.forEach((link) => {
+        const item = document.createElement('li');
+        const anchor = document.createElement('a');
+        anchor.href = link.getAttribute('href') || '#';
+        anchor.textContent = link.textContent?.trim() || 'Section';
+        if (link.classList.contains('level-3')) anchor.classList.add('is-nested');
+        anchor.addEventListener('click', () => {
+          closeSheet();
+          const layout = document.querySelector('.reader-layout');
+          layout?.classList.remove('show-index');
+          layout?.querySelectorAll('[data-reader-tab]').forEach((button) => {
+            const reading = button.getAttribute('data-reader-tab') === 'read';
+            button.classList.toggle('is-active', reading);
+            button.setAttribute('aria-pressed', reading ? 'true' : 'false');
+          });
+        });
+        item.appendChild(anchor);
+        pageList.appendChild(item);
+      });
+      pageBlock.hidden = false;
+    }
+
+    function openSheet() {
+      fillPageIndex();
+      sheet.hidden = false;
+      backdrop.hidden = false;
+      requestAnimationFrame(() => {
+        sheet.classList.add('is-open');
+        backdrop.classList.add('is-open');
+      });
+      openBtn.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('site-index-open');
+    }
+
+    function closeSheet() {
+      sheet.classList.remove('is-open');
+      backdrop.classList.remove('is-open');
+      openBtn.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('site-index-open');
+      window.setTimeout(() => {
+        if (!sheet.classList.contains('is-open')) {
+          sheet.hidden = true;
+          backdrop.hidden = true;
+        }
+      }, 220);
+    }
+
+    openBtn.addEventListener('click', () => {
+      const expanded = openBtn.getAttribute('aria-expanded') === 'true';
+      expanded ? closeSheet() : openSheet();
+    });
+    closeBtn?.addEventListener('click', closeSheet);
+    backdrop.addEventListener('click', closeSheet);
+    sheet.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeSheet));
+    document.addEventListener('click', (event) => {
+      const target = event.target;
+      if (target instanceof Element && target.closest('[data-open-search]')) closeSheet();
+    });
+    window.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && openBtn.getAttribute('aria-expanded') === 'true') closeSheet();
+    });
+  }
+
+  function initReaderTabs() {
+    const layout = document.querySelector('.reader-layout');
+    if (!(layout instanceof HTMLElement) || layout.dataset.tabsBound === 'true') return;
+    const links = layout.querySelectorAll('.toc-list a');
+    if (!links.length) return;
+    layout.dataset.tabsBound = 'true';
+
+    const bar = document.createElement('div');
+    bar.className = 'reader-switch';
+    bar.setAttribute('role', 'tablist');
+    bar.setAttribute('aria-label', 'Chapter view');
+    bar.innerHTML = `
+      <button type="button" class="reader-switch-btn is-active" data-reader-tab="read" role="tab" aria-pressed="true">Reading</button>
+      <button type="button" class="reader-switch-btn" data-reader-tab="index" role="tab" aria-pressed="false">Page index</button>
+    `;
+    layout.prepend(bar);
+
+    function show(which) {
+      const indexOn = which === 'index';
+      layout.classList.toggle('show-index', indexOn);
+      bar.querySelectorAll('[data-reader-tab]').forEach((button) => {
+        const active = button.getAttribute('data-reader-tab') === which;
+        button.classList.toggle('is-active', active);
+        button.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    bar.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const button = target.closest('[data-reader-tab]');
+      if (!button) return;
+      show(button.getAttribute('data-reader-tab') || 'read');
+    });
+
+    layout.querySelectorAll('.toc-link').forEach((link) => {
+      link.addEventListener('click', () => show('read'));
+    });
+  }
+
+  initSiteIndex();
+  initReaderTabs();
+</script>

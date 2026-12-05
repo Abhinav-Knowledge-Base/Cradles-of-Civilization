@@ -44,7 +44,6 @@ const episodes = getAllEpisodes().map((e) => ({
   const modal = document.getElementById('search-modal');
   const input = document.getElementById('search-input');
   const resultsContainer = document.getElementById('search-results');
-  const openBtn = document.getElementById('search-open-btn');
   const closeBtn = document.getElementById('search-close-btn');
 
   function openSearch() {
@@ -62,7 +61,10 @@ const episodes = getAllEpisodes().map((e) => ({
     renderResults([]);
   }
 
-  openBtn?.addEventListener('click', openSearch);
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (target instanceof Element && target.closest('[data-open-search]')) openSearch();
+  });
   closeBtn?.addEventListener('click', closeSearch);
 
   modal?.addEventListener('click', (e) => {
